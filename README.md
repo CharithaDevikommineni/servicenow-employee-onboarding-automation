@@ -30,25 +30,17 @@ ServiceNow Service Catalog, Flow Designer (Workflow Studio), Catalog Client Scri
 ## Screenshots
 
 **1. Service Portal form**
-![Portal form]
 
 **2. Dynamic form behaviour: Laptop Type UI Policy and past-date validation**
-![UI policy and date validation]
 
 **4. Manager email auto-filled by Client Script**
-![Manager email]
 
 **5. Flow Designer flow**
-![Flow]
 
 **6. Manager approval**
-![Approval]
 
 **7. IT, HR and Facilities tasks generated**
-![Tasks]
 
 **8. Business Rule blocking closure while tasks are open**
-![Business rule]
 
 **9. Report: onboarding tasks by team and status**
-![Report]
